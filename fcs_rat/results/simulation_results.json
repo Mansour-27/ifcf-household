@@ -1,0 +1,466 @@
+{
+  "family_id": "family_001",
+  "framework_enabled": true,
+  "scenarios_run": [
+    "phishing_001",
+    "malware_001",
+    "privacy_breach_001"
+  ],
+  "compare_approaches": true,
+  "results_by_approach": {
+    "baseline": [
+      {
+        "scenario_id": "phishing_001",
+        "scenario_type": "phishing",
+        "attack_successful": false,
+        "target_member": "child_2",
+        "data_exposed": [],
+        "threat_severity": 70,
+        "impact_score": 0
+      },
+      {
+        "scenario_id": "malware_001",
+        "scenario_type": "malware",
+        "infection_successful": true,
+        "target_device": "tablet",
+        "malware_type": "trojan",
+        "spread_to_network": true,
+        "data_compromised": [
+          "personal_files",
+          "credentials"
+        ],
+        "threat_severity": 75,
+        "impact_score": 112.5
+      },
+      {
+        "scenario_id": "privacy_breach_001",
+        "scenario_type": "privacy",
+        "breach_occurred": false,
+        "breach_type": "data_sharing_violation",
+        "data_exposed": [],
+        "data_sensitivity": 90,
+        "exposure_probability": 0.27,
+        "impact_severity": 85,
+        "impact_score": 0
+      }
+    ],
+    "koala_hero": [
+      {
+        "scenario_id": "phishing_001",
+        "scenario_type": "phishing",
+        "attack_successful": false,
+        "target_member": "child_1",
+        "data_exposed": [],
+        "threat_severity": 70,
+        "impact_score": 0
+      },
+      {
+        "scenario_id": "malware_001",
+        "scenario_type": "malware",
+        "infection_successful": false,
+        "target_device": "smartphone",
+        "malware_type": "trojan",
+        "spread_to_network": false,
+        "data_compromised": [],
+        "threat_severity": 75,
+        "impact_score": 0
+      },
+      {
+        "scenario_id": "privacy_breach_001",
+        "scenario_type": "privacy",
+        "breach_occurred": false,
+        "breach_type": "unauthorized_access",
+        "data_exposed": [],
+        "data_sensitivity": 80,
+        "exposure_probability": 0.06,
+        "impact_severity": 75,
+        "impact_score": 0
+      }
+    ],
+    "maqsood_game": [
+      {
+        "scenario_id": "phishing_001",
+        "scenario_type": "phishing",
+        "attack_successful": false,
+        "target_member": "child_2",
+        "data_exposed": [],
+        "threat_severity": 70,
+        "impact_score": 0
+      },
+      {
+        "scenario_id": "malware_001",
+        "scenario_type": "malware",
+        "infection_successful": true,
+        "target_device": "smartphone",
+        "malware_type": "trojan",
+        "spread_to_network": false,
+        "data_compromised": [
+          "personal_files",
+          "credentials"
+        ],
+        "threat_severity": 75,
+        "impact_score": 75
+      },
+      {
+        "scenario_id": "privacy_breach_001",
+        "scenario_type": "privacy",
+        "breach_occurred": false,
+        "breach_type": "unauthorized_access",
+        "data_exposed": [],
+        "data_sensitivity": 80,
+        "exposure_probability": 0.144,
+        "impact_severity": 75,
+        "impact_score": 0
+      }
+    ],
+    "security_tools": [
+      {
+        "scenario_id": "phishing_001",
+        "scenario_type": "phishing",
+        "attack_successful": false,
+        "target_member": "child_1",
+        "data_exposed": [],
+        "threat_severity": 70,
+        "impact_score": 0
+      },
+      {
+        "scenario_id": "malware_001",
+        "scenario_type": "malware",
+        "infection_successful": false,
+        "target_device": "smartphone",
+        "malware_type": "trojan",
+        "spread_to_network": false,
+        "data_compromised": [],
+        "threat_severity": 75,
+        "impact_score": 0
+      },
+      {
+        "scenario_id": "privacy_breach_001",
+        "scenario_type": "privacy",
+        "breach_occurred": true,
+        "breach_type": "data_sharing_violation",
+        "data_exposed": [
+          "child_location",
+          "school_info",
+          "photos"
+        ],
+        "data_sensitivity": 90,
+        "exposure_probability": 0.21600000000000003,
+        "impact_severity": 85,
+        "impact_score": 76.5
+      }
+    ],
+    "full_framework": [
+      {
+        "scenario_id": "phishing_001",
+        "scenario_type": "phishing",
+        "attack_successful": false,
+        "target_member": "parent_2",
+        "data_exposed": [],
+        "threat_severity": 80,
+        "impact_score": 0
+      },
+      {
+        "scenario_id": "malware_001",
+        "scenario_type": "malware",
+        "infection_successful": false,
+        "target_device": "smartphone",
+        "malware_type": "trojan",
+        "spread_to_network": false,
+        "data_compromised": [],
+        "threat_severity": 75,
+        "impact_score": 0
+      },
+      {
+        "scenario_id": "privacy_breach_001",
+        "scenario_type": "privacy",
+        "breach_occurred": false,
+        "breach_type": "unauthorized_access",
+        "data_exposed": [],
+        "data_sensitivity": 80,
+        "exposure_probability": 0.072,
+        "impact_severity": 75,
+        "impact_score": 0
+      }
+    ],
+    "security_only": [
+      {
+        "scenario_id": "phishing_001",
+        "scenario_type": "phishing",
+        "attack_successful": true,
+        "target_member": "child_1",
+        "data_exposed": [
+          "email",
+          "password"
+        ],
+        "threat_severity": 70,
+        "impact_score": 70
+      },
+      {
+        "scenario_id": "malware_001",
+        "scenario_type": "malware",
+        "infection_successful": false,
+        "target_device": "laptop",
+        "malware_type": "trojan",
+        "spread_to_network": false,
+        "data_compromised": [],
+        "threat_severity": 75,
+        "impact_score": 0
+      },
+      {
+        "scenario_id": "privacy_breach_001",
+        "scenario_type": "privacy",
+        "breach_occurred": true,
+        "breach_type": "unauthorized_access",
+        "data_exposed": [
+          "personal_info",
+          "location",
+          "contacts"
+        ],
+        "data_sensitivity": 80,
+        "exposure_probability": 0.204,
+        "impact_severity": 75,
+        "impact_score": 60.0
+      }
+    ],
+    "privacy_only": [
+      {
+        "scenario_id": "phishing_001",
+        "scenario_type": "phishing",
+        "attack_successful": false,
+        "target_member": "parent_2",
+        "data_exposed": [],
+        "threat_severity": 80,
+        "impact_score": 0
+      },
+      {
+        "scenario_id": "malware_001",
+        "scenario_type": "malware",
+        "infection_successful": false,
+        "target_device": "smartphone",
+        "malware_type": "trojan",
+        "spread_to_network": false,
+        "data_compromised": [],
+        "threat_severity": 75,
+        "impact_score": 0
+      },
+      {
+        "scenario_id": "privacy_breach_001",
+        "scenario_type": "privacy",
+        "breach_occurred": false,
+        "breach_type": "unauthorized_access",
+        "data_exposed": [],
+        "data_sensitivity": 80,
+        "exposure_probability": 0.12,
+        "impact_severity": 75,
+        "impact_score": 0
+      }
+    ],
+    "education_only": [
+      {
+        "scenario_id": "phishing_001",
+        "scenario_type": "phishing",
+        "attack_successful": false,
+        "target_member": "parent_2",
+        "data_exposed": [],
+        "threat_severity": 80,
+        "impact_score": 0
+      },
+      {
+        "scenario_id": "malware_001",
+        "scenario_type": "malware",
+        "infection_successful": false,
+        "target_device": "smartphone",
+        "malware_type": "trojan",
+        "spread_to_network": false,
+        "data_compromised": [],
+        "threat_severity": 75,
+        "impact_score": 0
+      },
+      {
+        "scenario_id": "privacy_breach_001",
+        "scenario_type": "privacy",
+        "breach_occurred": false,
+        "breach_type": "unauthorized_access",
+        "data_exposed": [],
+        "data_sensitivity": 80,
+        "exposure_probability": 0.16799999999999998,
+        "impact_severity": 75,
+        "impact_score": 0
+      }
+    ]
+  },
+  "metrics_by_approach": {
+    "baseline": {
+      "threat_detection_rate": 66.67,
+      "risk_reduction_percentage": 0.0,
+      "privacy_protection_rate": 100.0,
+      "average_impact_score": 37.5,
+      "total_scenarios": 3,
+      "detected_threats": 2
+    },
+    "koala_hero": {
+      "threat_detection_rate": 100.0,
+      "risk_reduction_percentage": 100.0,
+      "privacy_protection_rate": 100.0,
+      "average_impact_score": 0.0,
+      "total_scenarios": 3,
+      "detected_threats": 3
+    },
+    "maqsood_game": {
+      "threat_detection_rate": 66.67,
+      "risk_reduction_percentage": 33.33,
+      "privacy_protection_rate": 100.0,
+      "average_impact_score": 25.0,
+      "total_scenarios": 3,
+      "detected_threats": 2
+    },
+    "security_tools": {
+      "threat_detection_rate": 66.67,
+      "risk_reduction_percentage": 32.0,
+      "privacy_protection_rate": 66.67,
+      "average_impact_score": 25.5,
+      "total_scenarios": 3,
+      "detected_threats": 2
+    },
+    "full_framework": {
+      "threat_detection_rate": 100.0,
+      "risk_reduction_percentage": 100.0,
+      "privacy_protection_rate": 100.0,
+      "average_impact_score": 0.0,
+      "total_scenarios": 3,
+      "detected_threats": 3
+    },
+    "security_only": {
+      "threat_detection_rate": 33.33,
+      "risk_reduction_percentage": -15.56,
+      "privacy_protection_rate": 66.67,
+      "average_impact_score": 43.33,
+      "total_scenarios": 3,
+      "detected_threats": 1
+    },
+    "privacy_only": {
+      "threat_detection_rate": 100.0,
+      "risk_reduction_percentage": 100.0,
+      "privacy_protection_rate": 100.0,
+      "average_impact_score": 0.0,
+      "total_scenarios": 3,
+      "detected_threats": 3
+    },
+    "education_only": {
+      "threat_detection_rate": 100.0,
+      "risk_reduction_percentage": 100.0,
+      "privacy_protection_rate": 100.0,
+      "average_impact_score": 0.0,
+      "total_scenarios": 3,
+      "detected_threats": 3
+    }
+  },
+  "results_with_framework": [
+    {
+      "scenario_id": "phishing_001",
+      "scenario_type": "phishing",
+      "attack_successful": false,
+      "target_member": "parent_2",
+      "data_exposed": [],
+      "threat_severity": 80,
+      "impact_score": 0
+    },
+    {
+      "scenario_id": "malware_001",
+      "scenario_type": "malware",
+      "infection_successful": false,
+      "target_device": "smartphone",
+      "malware_type": "trojan",
+      "spread_to_network": false,
+      "data_compromised": [],
+      "threat_severity": 75,
+      "impact_score": 0
+    },
+    {
+      "scenario_id": "privacy_breach_001",
+      "scenario_type": "privacy",
+      "breach_occurred": false,
+      "breach_type": "unauthorized_access",
+      "data_exposed": [],
+      "data_sensitivity": 80,
+      "exposure_probability": 0.072,
+      "impact_severity": 75,
+      "impact_score": 0
+    }
+  ],
+  "results_without_framework": [
+    {
+      "scenario_id": "phishing_001",
+      "scenario_type": "phishing",
+      "attack_successful": false,
+      "target_member": "child_2",
+      "data_exposed": [],
+      "threat_severity": 70,
+      "impact_score": 0
+    },
+    {
+      "scenario_id": "malware_001",
+      "scenario_type": "malware",
+      "infection_successful": true,
+      "target_device": "tablet",
+      "malware_type": "trojan",
+      "spread_to_network": true,
+      "data_compromised": [
+        "personal_files",
+        "credentials"
+      ],
+      "threat_severity": 75,
+      "impact_score": 112.5
+    },
+    {
+      "scenario_id": "privacy_breach_001",
+      "scenario_type": "privacy",
+      "breach_occurred": false,
+      "breach_type": "data_sharing_violation",
+      "data_exposed": [],
+      "data_sensitivity": 90,
+      "exposure_probability": 0.27,
+      "impact_severity": 85,
+      "impact_score": 0
+    }
+  ],
+  "metrics": {
+    "threat_detection_rate": 100.0,
+    "risk_reduction_percentage": 100.0,
+    "privacy_protection_rate": 100.0,
+    "average_impact_score": 0.0,
+    "total_scenarios": 3,
+    "detected_threats": 3
+  },
+  "comparison": {
+    "framework_vs_baseline": {
+      "risk_reduction": -37.5,
+      "detection_improvement": 33.33
+    },
+    "framework_vs_koala_hero": {
+      "risk_reduction": 0.0,
+      "detection_improvement": 0.0
+    },
+    "framework_vs_maqsood_game": {
+      "risk_reduction": -25.0,
+      "detection_improvement": 33.33
+    },
+    "framework_vs_security_tools": {
+      "risk_reduction": -25.5,
+      "detection_improvement": 33.33
+    },
+    "framework_vs_security_only": {
+      "risk_reduction": -43.33,
+      "detection_improvement": 66.67
+    },
+    "framework_vs_privacy_only": {
+      "risk_reduction": 0.0,
+      "detection_improvement": 0.0
+    },
+    "framework_vs_education_only": {
+      "risk_reduction": 0.0,
+      "detection_improvement": 0.0
+    }
+  }
+}

@@ -1,0 +1,7 @@
+metric,ws,mean_delta_M7_minus_M8,boot_ci95_lo,boot_ci95_hi,N,B,seed,note,mean_abs_linear_vs_residual,max_abs_linear_vs_residual,mean_abs_recovered_vs_residual,max_abs_recovered_vs_residual,sign_disagreement_linear_vs_residual_count,sign_disagreement_pct,max_abs_residual_vs_total_ratio,zero_component_nrl_row_count
+linear_ws_sec_plus_wp_priv,0.5,0.00138696,0.00064784,0.00221666,500,2000,20260722,,,,,,,,,
+rational_combined_stored_residual_loss,0.5,-6.349e-05,-0.00088034,0.00070449,500,2000,20260724,,,,,,,,,
+rational_from_total_realized_over_potential,0.5,-6.349e-05,-0.00089579,0.00073592,500,2000,20260725,,,,,,,,,
+rational_recovered_via_A_over_component_nrl,0.5,-7.898e-05,-0.00090674,0.00076263,500,2000,20260723,unreliable when a component NRL is ~0,,,,,,,,
+linear_minus_residual_delta,0.5,0.00145045,0.00115044,0.00177353,500,2000,20260726,,,,,,,,,
+summary_stats,0.5,,,,500,,,,0.00230854,0.019611,1.573e-05,0.00775,13,2.6,5.1e-07,2

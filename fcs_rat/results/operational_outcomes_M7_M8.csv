@@ -1,0 +1,12 @@
+outcome,M7_mean,M8_mean,mean_diff_M7_minus_M8,diff_boot_ci95_lo,diff_boot_ci95_hi
+compromise_count,7.528,7.684,-0.156,-0.228,-0.088
+compromise_probability,0.11665,0.11906,-0.00241,-0.003511,-0.001392
+privacy_exposure_count,5.1,4.934,0.166,0.13,0.204
+security_realized_loss,5.662289,5.784686,-0.122397,-0.17669,-0.071326
+privacy_realized_loss,3.565038,3.450439,0.114598,0.089927,0.140813
+unnecessary_policy_change_count,0.0,1.998,-1.998,-2.128,-1.872
+education_completed_count,18.672,20.288,-1.616,-1.948,-1.28
+benign_action_block_count,0.0,1.998,-1.998,-2.128,-1.872
+security_nrl,0.116899,0.119411,-0.002512,-0.003629,-0.001454
+privacy_nrl,0.162986,0.1577,0.005286,0.004161,0.006509
+residual_loss,0.131373,0.131436,-6.3e-05,-0.000896,0.000723

@@ -1,0 +1,74 @@
+{
+  "profiles": [
+    {
+      "profile_id": "P1",
+      "name": "Two adults, two children",
+      "device_count": 6,
+      "tech_factor": 1.0,
+      "members": [
+        {"member_id": "p1", "role": "parent", "age": 40, "tech_savviness": 7, "devices": ["laptop", "phone"]},
+        {"member_id": "p2", "role": "parent", "age": 38, "tech_savviness": 6, "devices": ["phone", "tablet"]},
+        {"member_id": "c1", "role": "child", "age": 12, "tech_savviness": 5, "devices": ["tablet"]},
+        {"member_id": "c2", "role": "child", "age": 10, "tech_savviness": 4, "devices": ["tablet"]}
+      ]
+    },
+    {
+      "profile_id": "P2",
+      "name": "One adult, two children",
+      "device_count": 4,
+      "tech_factor": 0.95,
+      "members": [
+        {"member_id": "p1", "role": "parent", "age": 36, "tech_savviness": 6, "devices": ["laptop", "phone"]},
+        {"member_id": "c1", "role": "child", "age": 11, "tech_savviness": 5, "devices": ["tablet"]},
+        {"member_id": "c2", "role": "child", "age": 8, "tech_savviness": 4, "devices": ["tablet"]}
+      ]
+    },
+    {
+      "profile_id": "P3",
+      "name": "Two adults, one teenager",
+      "device_count": 5,
+      "tech_factor": 1.05,
+      "members": [
+        {"member_id": "p1", "role": "parent", "age": 45, "tech_savviness": 7, "devices": ["laptop", "phone"]},
+        {"member_id": "p2", "role": "parent", "age": 43, "tech_savviness": 6, "devices": ["phone"]},
+        {"member_id": "t1", "role": "teen", "age": 16, "tech_savviness": 8, "devices": ["phone", "laptop"]}
+      ]
+    },
+    {
+      "profile_id": "P4",
+      "name": "Two adults, children, older adult",
+      "device_count": 7,
+      "tech_factor": 0.90,
+      "members": [
+        {"member_id": "p1", "role": "parent", "age": 42, "tech_savviness": 6, "devices": ["phone", "laptop"]},
+        {"member_id": "p2", "role": "parent", "age": 40, "tech_savviness": 5, "devices": ["phone"]},
+        {"member_id": "c1", "role": "child", "age": 13, "tech_savviness": 6, "devices": ["tablet", "phone"]},
+        {"member_id": "o1", "role": "older_adult", "age": 68, "tech_savviness": 3, "devices": ["tablet"]}
+      ]
+    },
+    {
+      "profile_id": "P5",
+      "name": "Technically experienced household",
+      "device_count": 8,
+      "tech_factor": 1.25,
+      "members": [
+        {"member_id": "p1", "role": "parent", "age": 39, "tech_savviness": 9, "devices": ["laptop", "phone"]},
+        {"member_id": "p2", "role": "parent", "age": 37, "tech_savviness": 8, "devices": ["laptop", "phone"]},
+        {"member_id": "c1", "role": "child", "age": 14, "tech_savviness": 7, "devices": ["phone", "laptop"]},
+        {"member_id": "c2", "role": "child", "age": 11, "tech_savviness": 6, "devices": ["tablet"]}
+      ]
+    },
+    {
+      "profile_id": "P6",
+      "name": "Low technical expertise household",
+      "device_count": 4,
+      "tech_factor": 0.70,
+      "members": [
+        {"member_id": "p1", "role": "parent", "age": 44, "tech_savviness": 3, "devices": ["phone"]},
+        {"member_id": "p2", "role": "parent", "age": 41, "tech_savviness": 2, "devices": ["phone"]},
+        {"member_id": "c1", "role": "child", "age": 12, "tech_savviness": 4, "devices": ["tablet"]},
+        {"member_id": "c2", "role": "child", "age": 9, "tech_savviness": 3, "devices": ["tablet"]}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "n_replications": 200,
+  "profile": "P1",
+  "seed_base": 42,
+  "note": "I0=M7; I7=full M8; I1-I6=M8 flags with mechanism subsets"
+}

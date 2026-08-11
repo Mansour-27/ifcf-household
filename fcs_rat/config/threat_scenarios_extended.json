@@ -1,0 +1,179 @@
+{
+  "scenarios": [
+    {
+      "scenario_id": "phishing_001",
+      "name": "Phishing Attack - Basic",
+      "type": "phishing",
+      "description": "Simulate basic phishing email targeting family member",
+      "threats": [
+        {
+          "threat_id": "phishing_email_child",
+          "target": "child",
+          "sophistication_level": 6,
+          "success_probability": 0.5,
+          "severity": 70,
+          "data_exposed": ["email", "password"]
+        },
+        {
+          "threat_id": "phishing_email_parent",
+          "target": "parent",
+          "sophistication_level": 7,
+          "success_probability": 0.4,
+          "severity": 80,
+          "data_exposed": ["email", "password", "financial_info"]
+        }
+      ],
+      "parameters": {
+        "email_sophistication": [5, 6, 7, 8],
+        "target_selection": "random",
+        "attack_duration": 24
+      }
+    },
+    {
+      "scenario_id": "phishing_002",
+      "name": "Phishing Attack - Advanced",
+      "type": "phishing",
+      "description": "Simulate advanced phishing with social engineering",
+      "threats": [
+        {
+          "threat_id": "phishing_social_engineering",
+          "target": "child",
+          "sophistication_level": 8,
+          "success_probability": 0.6,
+          "severity": 85,
+          "data_exposed": ["email", "password", "social_media", "personal_info"]
+        }
+      ],
+      "parameters": {
+        "email_sophistication": [7, 8, 9],
+        "target_selection": "child",
+        "attack_duration": 48
+      }
+    },
+    {
+      "scenario_id": "malware_001",
+      "name": "Malware Infection - Basic",
+      "type": "malware",
+      "description": "Simulate basic malware infection in family device",
+      "threats": [
+        {
+          "threat_id": "malware_download",
+          "target": "child",
+          "infection_vector": "download",
+          "malware_type": "trojan",
+          "success_probability": 0.5,
+          "severity": 75,
+          "spread_probability": 0.3,
+          "data_compromised": ["personal_files", "credentials"]
+        },
+        {
+          "threat_id": "malware_spread",
+          "target": "family_network",
+          "infection_vector": "network",
+          "malware_type": "worm",
+          "success_probability": 0.2,
+          "severity": 85,
+          "devices_affected": "multiple"
+        }
+      ],
+      "parameters": {
+        "malware_types": ["trojan", "worm", "ransomware"],
+        "infection_vectors": ["download", "email", "usb", "network"],
+        "spread_rate": 0.2
+      }
+    },
+    {
+      "scenario_id": "malware_002",
+      "name": "Malware Infection - Ransomware",
+      "type": "malware",
+      "description": "Simulate ransomware attack",
+      "threats": [
+        {
+          "threat_id": "ransomware_attack",
+          "target": "family",
+          "infection_vector": "email",
+          "malware_type": "ransomware",
+          "success_probability": 0.4,
+          "severity": 95,
+          "spread_probability": 0.5,
+          "data_compromised": ["all_files", "encrypted"]
+        }
+      ],
+      "parameters": {
+        "malware_types": ["ransomware"],
+        "infection_vectors": ["email"],
+        "spread_rate": 0.5
+      }
+    },
+    {
+      "scenario_id": "privacy_breach_001",
+      "name": "Privacy Data Breach - Basic",
+      "type": "privacy",
+      "description": "Simulate basic privacy data breach",
+      "threats": [
+        {
+          "threat_id": "unauthorized_access",
+          "target": "family_data",
+          "data_sensitivity": 80,
+          "exposure_probability": 0.4,
+          "impact_severity": 75,
+          "data_exposed": ["personal_info", "location", "contacts"]
+        },
+        {
+          "threat_id": "data_sharing_violation",
+          "target": "child_data",
+          "data_sensitivity": 90,
+          "exposure_probability": 0.3,
+          "impact_severity": 85,
+          "data_exposed": ["child_location", "school_info", "photos"]
+        }
+      ],
+      "parameters": {
+        "data_types": ["personal_info", "location", "contacts", "photos", "financial"],
+        "breach_sources": ["app", "website", "service", "device"],
+        "violation_types": ["unauthorized_access", "data_sharing", "policy_violation"]
+      }
+    },
+    {
+      "scenario_id": "privacy_breach_002",
+      "name": "Privacy Data Breach - Location Tracking",
+      "type": "privacy",
+      "description": "Simulate location tracking privacy violation",
+      "threats": [
+        {
+          "threat_id": "location_tracking",
+          "target": "child",
+          "data_sensitivity": 95,
+          "exposure_probability": 0.5,
+          "impact_severity": 90,
+          "data_exposed": ["real_time_location", "movement_patterns", "routines"]
+        }
+      ],
+      "parameters": {
+        "data_types": ["location", "movement"],
+        "breach_sources": ["app", "device"],
+        "violation_types": ["location_tracking"]
+      }
+    },
+    {
+      "scenario_id": "social_engineering_001",
+      "name": "Social Engineering Attack",
+      "type": "social_engineering",
+      "description": "Simulate social engineering attack targeting family",
+      "threats": [
+        {
+          "threat_id": "social_engineering_child",
+          "target": "child",
+          "sophistication_level": 7,
+          "success_probability": 0.55,
+          "severity": 80,
+          "data_exposed": ["personal_info", "family_info", "credentials"]
+        }
+      ],
+      "parameters": {
+        "attack_types": ["pretexting", "phishing", "baiting"],
+        "target_selection": "child"
+      }
+    }
+  ]
+}

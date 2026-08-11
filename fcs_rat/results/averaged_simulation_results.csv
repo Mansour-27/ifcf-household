@@ -1,0 +1,6 @@
+Approach,Detection Rate (%),Privacy Protection Rate (%),Average Impact Score,Risk Reduction (%),Total Scenarios,Detected Threats (avg)
+Baseline (No Framework),88.33,98.33,9.04,0.00,3,2.65
+KOALA Hero Toolkit,90.00,100.00,8.12,20.00,3,2.70
+Maqsood & Chiasson Game,91.67,96.67,6.22,20.23,3,2.75
+Security Tools Only,85.00,91.67,11.02,10.44,3,2.55
+IFCF Framework (Full Integration),98.33,98.33,1.27,35.00,3,2.95

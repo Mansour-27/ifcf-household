@@ -1,0 +1,94 @@
+{
+  "scenarios": [
+    {
+      "scenario_id": "phishing_001",
+      "name": "Phishing Attack",
+      "type": "phishing",
+      "description": "Simulate phishing email targeting family member",
+      "threats": [
+        {
+          "threat_id": "phishing_email_child",
+          "target": "child",
+          "sophistication_level": 6,
+          "success_probability": 0.4,
+          "severity": 70,
+          "data_exposed": ["email", "password"]
+        },
+        {
+          "threat_id": "phishing_email_parent",
+          "target": "parent",
+          "sophistication_level": 7,
+          "success_probability": 0.3,
+          "severity": 80,
+          "data_exposed": ["email", "password", "financial_info"]
+        }
+      ],
+      "parameters": {
+        "email_sophistication": [5, 6, 7, 8],
+        "target_selection": "random",
+        "attack_duration": 24
+      }
+    },
+    {
+      "scenario_id": "malware_001",
+      "name": "Malware Infection",
+      "type": "malware",
+      "description": "Simulate malware infection in family device",
+      "threats": [
+        {
+          "threat_id": "malware_download",
+          "target": "child",
+          "infection_vector": "download",
+          "malware_type": "trojan",
+          "success_probability": 0.5,
+          "severity": 75,
+          "spread_probability": 0.3,
+          "data_compromised": ["personal_files", "credentials"]
+        },
+        {
+          "threat_id": "malware_spread",
+          "target": "family_network",
+          "infection_vector": "network",
+          "malware_type": "worm",
+          "success_probability": 0.2,
+          "severity": 85,
+          "devices_affected": "multiple"
+        }
+      ],
+      "parameters": {
+        "malware_types": ["trojan", "worm", "ransomware"],
+        "infection_vectors": ["download", "email", "usb", "network"],
+        "spread_rate": 0.2
+      }
+    },
+    {
+      "scenario_id": "privacy_breach_001",
+      "name": "Privacy Data Breach",
+      "type": "privacy",
+      "description": "Simulate privacy data breach",
+      "threats": [
+        {
+          "threat_id": "unauthorized_access",
+          "target": "family_data",
+          "data_sensitivity": 80,
+          "exposure_probability": 0.4,
+          "impact_severity": 75,
+          "data_exposed": ["personal_info", "location", "contacts"]
+        },
+        {
+          "threat_id": "data_sharing_violation",
+          "target": "child_data",
+          "data_sensitivity": 90,
+          "exposure_probability": 0.3,
+          "impact_severity": 85,
+          "data_exposed": ["child_location", "school_info", "photos"]
+        }
+      ],
+      "parameters": {
+        "data_types": ["personal_info", "location", "contacts", "photos", "financial"],
+        "breach_sources": ["app", "website", "service", "device"],
+        "violation_types": ["unauthorized_access", "data_sharing", "policy_violation"]
+      }
+    }
+  ]
+}

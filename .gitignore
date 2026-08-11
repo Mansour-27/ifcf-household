@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# OS / editor metadata
+.DS_Store
+Thumbs.db
+*:Zone.Identifier
+*~
+*.bak
+
+# LaTeX build artefacts
+*.aux
+*.abs
+*.bbl
+*.blg
+*.log
+*.out
+*.spl
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+
+# Build-time template symlink (cas-sc.cls / cas-common.sty / elsarticle-num.bst
+# are provided by TeX Live; the symlink is not portable and is not required)
+
+# Local exploratory audit outputs and one-off scripts (not part of the release)
+fcs_rat/results/audit_single_attenuation/
+fcs_rat/results/audit_attenuation_extended/
+fcs_rat/scripts/_setup_single_attenuation_branch.sh
+fcs_rat/scripts/run_attenuation_audit.py
+
+# Local run logs / temporary
+nohup.out
+*_nohup.out
+*_exit_code.txt
+*_make_exit_code.txt
+*.tmp
+fcs_rat/results/test_report.txt
+
+# Build previews / rendered page images (regenerated from PDFs)
+build_preview/
+build_preview_supp/

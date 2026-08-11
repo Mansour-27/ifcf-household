@@ -1,0 +1,60 @@
+{
+  "family_profiles": [
+    {
+      "family_id": "family_001",
+      "family_name": "Sample Family",
+      "members": [
+        {
+          "member_id": "parent_1",
+          "role": "parent",
+          "age": 40,
+          "tech_savviness": 7,
+          "devices": ["laptop", "smartphone"],
+          "online_behavior": "moderate",
+          "risk_taking": "low"
+        },
+        {
+          "member_id": "parent_2",
+          "role": "parent",
+          "age": 38,
+          "tech_savviness": 6,
+          "devices": ["smartphone", "tablet"],
+          "online_behavior": "moderate",
+          "risk_taking": "low"
+        },
+        {
+          "member_id": "child_1",
+          "role": "child",
+          "age": 12,
+          "tech_savviness": 8,
+          "devices": ["smartphone", "tablet"],
+          "online_behavior": "high",
+          "risk_taking": "moderate"
+        },
+        {
+          "member_id": "child_2",
+          "role": "child",
+          "age": 9,
+          "tech_savviness": 5,
+          "devices": ["tablet"],
+          "online_behavior": "moderate",
+          "risk_taking": "high"
+        }
+      ],
+      "network_config": {
+        "devices_count": 6,
+        "network_type": "home_wifi",
+        "security_level": "moderate"
+      },
+      "gcc_context": {
+        "region": "GCC",
+        "language": "Arabic",
+        "cultural_factors": {
+          "family_structure": "extended",
+          "privacy_norms": "high",
+          "digital_adoption": "moderate"
+        }
+      }
+    }
+  ]
+}

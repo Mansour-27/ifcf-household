@@ -1,0 +1,97 @@
+{
+  "competitive_solutions": [
+    {
+      "solution_id": "koala_hero",
+      "name": "KOALA Hero Toolkit",
+      "authors": "Wang et al. (2024)",
+      "description": "Family toolkit for mobile datafication risks - Privacy-focused",
+      "components": {
+        "security": false,
+        "privacy": true,
+        "education": false
+      },
+      "characteristics": {
+        "focus": "privacy",
+        "scope": "mobile_apps",
+        "family_level": true,
+        "gcc_context": false
+      },
+      "effectiveness": {
+        "privacy_protection": 0.75,
+        "security_protection": 0.20,
+        "education_effectiveness": 0.15,
+        "mobile_apps_focus": 0.90,
+        "other_threats": 0.30
+      },
+      "limitations": [
+        "Privacy only, missing security",
+        "Mobile apps focus only",
+        "Missing education component",
+        "No comprehensive framework"
+      ]
+    },
+    {
+      "solution_id": "maqsood_game",
+      "name": "Maqsood & Chiasson Game",
+      "authors": "Maqsood & Chiasson (2021)",
+      "description": "Game combining cybersecurity, privacy, and digital literacy for tweens",
+      "components": {
+        "security": true,
+        "privacy": true,
+        "education": true
+      },
+      "characteristics": {
+        "focus": "education",
+        "scope": "game_based",
+        "family_level": false,
+        "gcc_context": false,
+        "target_age": "tweens"
+      },
+      "effectiveness": {
+        "privacy_protection": 0.60,
+        "security_protection": 0.55,
+        "education_effectiveness": 0.70,
+        "game_context": 0.80,
+        "real_world_protection": 0.40,
+        "family_integration": 0.30
+      },
+      "limitations": [
+        "Game only, not comprehensive framework",
+        "Tweens only, not family-level",
+        "Limited technical security tools",
+        "Game context, not real-world protection"
+      ]
+    },
+    {
+      "solution_id": "security_tools",
+      "name": "Security Tools Only",
+      "authors": "Generic Security Solutions",
+      "description": "Traditional security tools (antivirus, firewall, etc.)",
+      "components": {
+        "security": true,
+        "privacy": false,
+        "education": false
+      },
+      "characteristics": {
+        "focus": "security",
+        "scope": "technical",
+        "family_level": false,
+        "gcc_context": false
+      },
+      "effectiveness": {
+        "privacy_protection": 0.25,
+        "security_protection": 0.65,
+        "education_effectiveness": 0.10,
+        "malware_protection": 0.70,
+        "phishing_protection": 0.50,
+        "privacy_threats": 0.20
+      },
+      "limitations": [
+        "Security only, missing privacy",
+        "No education component",
+        "Not family-focused",
+        "Limited privacy protection"
+      ]
+    }
+  ]
+}

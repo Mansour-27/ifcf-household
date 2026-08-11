@@ -1,0 +1,869 @@
+{
+  "num_iterations": 20,
+  "family_id": "family_001",
+  "scenarios_run": [
+    "phishing_001",
+    "malware_001",
+    "privacy_breach_001"
+  ],
+  "averaged_metrics": {
+    "baseline": {
+      "threat_detection_rate": 88.3345,
+      "risk_reduction_percentage": 0.0,
+      "privacy_protection_rate": 98.3335,
+      "average_impact_score": 9.0415,
+      "total_scenarios": 3,
+      "detected_threats": 2.65
+    },
+    "koala_hero": {
+      "threat_detection_rate": 90.001,
+      "risk_reduction_percentage": 20.0,
+      "privacy_protection_rate": 100.0,
+      "average_impact_score": 8.125,
+      "total_scenarios": 3,
+      "detected_threats": 2.7
+    },
+    "maqsood_game": {
+      "threat_detection_rate": 91.667,
+      "risk_reduction_percentage": 20.2335,
+      "privacy_protection_rate": 96.667,
+      "average_impact_score": 6.2165,
+      "total_scenarios": 3,
+      "detected_threats": 2.75
+    },
+    "security_tools": {
+      "threat_detection_rate": 85.0015,
+      "risk_reduction_percentage": 10.443000000000001,
+      "privacy_protection_rate": 91.6675,
+      "average_impact_score": 11.016499999999999,
+      "total_scenarios": 3,
+      "detected_threats": 2.55
+    },
+    "full_framework": {
+      "threat_detection_rate": 98.3335,
+      "risk_reduction_percentage": 35.0,
+      "privacy_protection_rate": 98.3335,
+      "average_impact_score": 1.275,
+      "total_scenarios": 3,
+      "detected_threats": 2.95
+    }
+  },
+  "all_iteration_metrics": {
+    "baseline": {
+      "1": {
+        "threat_detection_rate": 100.0,
+        "risk_reduction_percentage": 0.0,
+        "privacy_protection_rate": 100.0,
+        "average_impact_score": 0.0,
+        "total_scenarios": 3,
+        "detected_threats": 3
+      },
+      "2": {
+        "threat_detection_rate": 66.67,
+        "risk_reduction_percentage": 0.0,
+        "privacy_protection_rate": 66.67,
+        "average_impact_score": 20.0,
+        "total_scenarios": 3,
+        "detected_threats": 2
+      },
+      "3": {
+        "threat_detection_rate": 66.67,
+        "risk_reduction_percentage": 0.0,
+        "privacy_protection_rate": 100.0,
+        "average_impact_score": 37.5,
+        "total_scenarios": 3,
+        "detected_threats": 2
+      },
+      "4": {
+        "threat_detection_rate": 66.67,
+        "risk_reduction_percentage": 0.0,
+        "privacy_protection_rate": 100.0,
+        "average_impact_score": 23.33,
+        "total_scenarios": 3,
+        "detected_threats": 2
+      },
+      "5": {
+        "threat_detection_rate": 66.67,
+        "risk_reduction_percentage": 0.0,
+        "privacy_protection_rate": 100.0,
+        "average_impact_score": 25.0,
+        "total_scenarios": 3,
+        "detected_threats": 2
+      },
+      "6": {
+        "threat_detection_rate": 100.0,
+        "risk_reduction_percentage": 0.0,
+        "privacy_protection_rate": 100.0,
+        "average_impact_score": 0.0,
+        "total_scenarios": 3,
+        "detected_threats": 3
+      },
+      "7": {
+        "threat_detection_rate": 100.0,
+        "risk_reduction_percentage": 0.0,
+        "privacy_protection_rate": 100.0,
+        "average_impact_score": 0.0,
+        "total_scenarios": 3,
+        "detected_threats": 3
+      },
+      "8": {
+        "threat_detection_rate": 100.0,
+        "risk_reduction_percentage": 0.0,
+        "privacy_protection_rate": 100.0,
+        "average_impact_score": 0.0,
+        "total_scenarios": 3,
+        "detected_threats": 3
+      },
+      "9": {
+        "threat_detection_rate": 100.0,
+        "risk_reduction_percentage": 0.0,
+        "privacy_protection_rate": 100.0,
+        "average_impact_score": 0.0,
+        "total_scenarios": 3,
+        "detected_threats": 3
+      },
+      "10": {
+        "threat_detection_rate": 100.0,
+        "risk_reduction_percentage": 0.0,
+        "privacy_protection_rate": 100.0,
+        "average_impact_score": 0.0,
+        "total_scenarios": 3,
+        "detected_threats": 3
+      },
+      "11": {
+        "threat_detection_rate": 66.67,
+        "risk_reduction_percentage": 0.0,
+        "privacy_protection_rate": 100.0,
+        "average_impact_score": 25.0,
+        "total_scenarios": 3,
+        "detected_threats": 2
+      },
+      "12": {
+        "threat_detection_rate": 66.67,
+        "risk_reduction_percentage": 0.0,
+        "privacy_protection_rate": 100.0,
+        "average_impact_score": 25.0,
+        "total_scenarios": 3,
+        "detected_threats": 2
+      },
+      "13": {
+        "threat_detection_rate": 100.0,
+        "risk_reduction_percentage": 0.0,
+        "privacy_protection_rate": 100.0,
+        "average_impact_score": 0.0,
+        "total_scenarios": 3,
+        "detected_threats": 3
+      },
+      "14": {
+        "threat_detection_rate": 100.0,
+        "risk_reduction_percentage": 0.0,
+        "privacy_protection_rate": 100.0,
+        "average_impact_score": 0.0,
+        "total_scenarios": 3,
+        "detected_threats": 3
+      },
+      "15": {
+        "threat_detection_rate": 100.0,
+        "risk_reduction_percentage": 0.0,
+        "privacy_protection_rate": 100.0,
+        "average_impact_score": 0.0,
+        "total_scenarios": 3,
+        "detected_threats": 3
+      },
+      "16": {
+        "threat_detection_rate": 100.0,
+        "risk_reduction_percentage": 0.0,
+        "privacy_protection_rate": 100.0,
+        "average_impact_score": 0.0,
+        "total_scenarios": 3,
+        "detected_threats": 3
+      },
+      "17": {
+        "threat_detection_rate": 66.67,
+        "risk_reduction_percentage": 0.0,
+        "privacy_protection_rate": 100.0,
+        "average_impact_score": 25.0,
+        "total_scenarios": 3,
+        "detected_threats": 2
+      },
+      "18": {
+        "threat_detection_rate": 100.0,
+        "risk_reduction_percentage": 0.0,
+        "privacy_protection_rate": 100.0,
+        "average_impact_score": 0.0,
+        "total_scenarios": 3,
+        "detected_threats": 3
+      },
+      "19": {
+        "threat_detection_rate": 100.0,
+        "risk_reduction_percentage": 0.0,
+        "privacy_protection_rate": 100.0,
+        "average_impact_score": 0.0,
+        "total_scenarios": 3,
+        "detected_threats": 3
+      },
+      "20": {
+        "threat_detection_rate": 100.0,
+        "risk_reduction_percentage": 0.0,
+        "privacy_protection_rate": 100.0,
+        "average_impact_score": 0.0,
+        "total_scenarios": 3,
+        "detected_threats": 3
+      }
+    },
+    "koala_hero": {
+      "1": {
+        "threat_detection_rate": 66.67,
+        "risk_reduction_percentage": 0.0,
+        "privacy_protection_rate": 100.0,
+        "average_impact_score": 37.5,
+        "total_scenarios": 3,
+        "detected_threats": 2
+      },
+      "2": {
+        "threat_detection_rate": 100.0,
+        "risk_reduction_percentage": 100.0,
+        "privacy_protection_rate": 100.0,
+        "average_impact_score": 0.0,
+        "total_scenarios": 3,
+        "detected_threats": 3
+      },
+      "3": {
+        "threat_detection_rate": 100.0,
+        "risk_reduction_percentage": 100.0,
+        "privacy_protection_rate": 100.0,
+        "average_impact_score": 0.0,
+        "total_scenarios": 3,
+        "detected_threats": 3
+      },
+      "4": {
+        "threat_detection_rate": 100.0,
+        "risk_reduction_percentage": 100.0,
+        "privacy_protection_rate": 100.0,
+        "average_impact_score": 0.0,
+        "total_scenarios": 3,
+        "detected_threats": 3
+      },
+      "5": {
+        "threat_detection_rate": 66.67,
+        "risk_reduction_percentage": 0.0,
+        "privacy_protection_rate": 100.0,
+        "average_impact_score": 25.0,
+        "total_scenarios": 3,
+        "detected_threats": 2
+      },
+      "6": {
+        "threat_detection_rate": 100.0,
+        "risk_reduction_percentage": 0.0,
+        "privacy_protection_rate": 100.0,
+        "average_impact_score": 0.0,
+        "total_scenarios": 3,
+        "detected_threats": 3
+      },
+      "7": {
+        "threat_detection_rate": 100.0,
+        "risk_reduction_percentage": 0.0,
+        "privacy_protection_rate": 100.0,
+        "average_impact_score": 0.0,
+        "total_scenarios": 3,
+        "detected_threats": 3
+      },
+      "8": {
+        "threat_detection_rate": 100.0,
+        "risk_reduction_percentage": 0.0,
+        "privacy_protection_rate": 100.0,
+        "average_impact_score": 0.0,
+        "total_scenarios": 3,
+        "detected_threats": 3
+      },
+      "9": {
+        "threat_detection_rate": 100.0,
+        "risk_reduction_percentage": 0.0,
+        "privacy_protection_rate": 100.0,
+        "average_impact_score": 0.0,
+        "total_scenarios": 3,
+        "detected_threats": 3
+      },
+      "10": {
+        "threat_detection_rate": 100.0,
+        "risk_reduction_percentage": 0.0,
+        "privacy_protection_rate": 100.0,
+        "average_impact_score": 0.0,
+        "total_scenarios": 3,
+        "detected_threats": 3
+      },
+      "11": {
+        "threat_detection_rate": 66.67,
+        "risk_reduction_percentage": 0.0,
+        "privacy_protection_rate": 100.0,
+        "average_impact_score": 25.0,
+        "total_scenarios": 3,
+        "detected_threats": 2
+      },
+      "12": {
+        "threat_detection_rate": 100.0,
+        "risk_reduction_percentage": 100.0,
+        "privacy_protection_rate": 100.0,
+        "average_impact_score": 0.0,
+        "total_scenarios": 3,
+        "detected_threats": 3
+      },
+      "13": {
+        "threat_detection_rate": 100.0,
+        "risk_reduction_percentage": 0.0,
+        "privacy_protection_rate": 100.0,
+        "average_impact_score": 0.0,
+        "total_scenarios": 3,
+        "detected_threats": 3
+      },
+      "14": {
+        "threat_detection_rate": 100.0,
+        "risk_reduction_percentage": 0.0,
+        "privacy_protection_rate": 100.0,
+        "average_impact_score": 0.0,
+        "total_scenarios": 3,
+        "detected_threats": 3
+      },
+      "15": {
+        "threat_detection_rate": 66.67,
+        "risk_reduction_percentage": 0.0,
+        "privacy_protection_rate": 100.0,
+        "average_impact_score": 25.0,
+        "total_scenarios": 3,
+        "detected_threats": 2
+      },
+      "16": {
+        "threat_detection_rate": 66.67,
+        "risk_reduction_percentage": 0.0,
+        "privacy_protection_rate": 100.0,
+        "average_impact_score": 25.0,
+        "total_scenarios": 3,
+        "detected_threats": 2
+      },
+      "17": {
+        "threat_detection_rate": 66.67,
+        "risk_reduction_percentage": 0.0,
+        "privacy_protection_rate": 100.0,
+        "average_impact_score": 25.0,
+        "total_scenarios": 3,
+        "detected_threats": 2
+      },
+      "18": {
+        "threat_detection_rate": 100.0,
+        "risk_reduction_percentage": 0.0,
+        "privacy_protection_rate": 100.0,
+        "average_impact_score": 0.0,
+        "total_scenarios": 3,
+        "detected_threats": 3
+      },
+      "19": {
+        "threat_detection_rate": 100.0,
+        "risk_reduction_percentage": 0.0,
+        "privacy_protection_rate": 100.0,
+        "average_impact_score": 0.0,
+        "total_scenarios": 3,
+        "detected_threats": 3
+      },
+      "20": {
+        "threat_detection_rate": 100.0,
+        "risk_reduction_percentage": 0.0,
+        "privacy_protection_rate": 100.0,
+        "average_impact_score": 0.0,
+        "total_scenarios": 3,
+        "detected_threats": 3
+      }
+    },
+    "maqsood_game": {
+      "1": {
+        "threat_detection_rate": 100.0,
+        "risk_reduction_percentage": 0.0,
+        "privacy_protection_rate": 100.0,
+        "average_impact_score": 0.0,
+        "total_scenarios": 3,
+        "detected_threats": 3
+      },
+      "2": {
+        "threat_detection_rate": 100.0,
+        "risk_reduction_percentage": 100.0,
+        "privacy_protection_rate": 100.0,
+        "average_impact_score": 0.0,
+        "total_scenarios": 3,
+        "detected_threats": 3
+      },
+      "3": {
+        "threat_detection_rate": 100.0,
+        "risk_reduction_percentage": 100.0,
+        "privacy_protection_rate": 100.0,
+        "average_impact_score": 0.0,
+        "total_scenarios": 3,
+        "detected_threats": 3
+      },
+      "4": {
+        "threat_detection_rate": 100.0,
+        "risk_reduction_percentage": 100.0,
+        "privacy_protection_rate": 100.0,
+        "average_impact_score": 0.0,
+        "total_scenarios": 3,
+        "detected_threats": 3
+      },
+      "5": {
+        "threat_detection_rate": 33.33,
+        "risk_reduction_percentage": -93.33,
+        "privacy_protection_rate": 100.0,
+        "average_impact_score": 48.33,
+        "total_scenarios": 3,
+        "detected_threats": 1
+      },
+      "6": {
+        "threat_detection_rate": 100.0,
+        "risk_reduction_percentage": 0.0,
+        "privacy_protection_rate": 100.0,
+        "average_impact_score": 0.0,
+        "total_scenarios": 3,
+        "detected_threats": 3
+      },
+      "7": {
+        "threat_detection_rate": 100.0,
+        "risk_reduction_percentage": 0.0,
+        "privacy_protection_rate": 100.0,
+        "average_impact_score": 0.0,
+        "total_scenarios": 3,
+        "detected_threats": 3
+      },
+      "8": {
+        "threat_detection_rate": 100.0,
+        "risk_reduction_percentage": 0.0,
+        "privacy_protection_rate": 100.0,
+        "average_impact_score": 0.0,
+        "total_scenarios": 3,
+        "detected_threats": 3
+      },
+      "9": {
+        "threat_detection_rate": 100.0,
+        "risk_reduction_percentage": 0.0,
+        "privacy_protection_rate": 100.0,
+        "average_impact_score": 0.0,
+        "total_scenarios": 3,
+        "detected_threats": 3
+      },
+      "10": {
+        "threat_detection_rate": 100.0,
+        "risk_reduction_percentage": 0.0,
+        "privacy_protection_rate": 100.0,
+        "average_impact_score": 0.0,
+        "total_scenarios": 3,
+        "detected_threats": 3
+      },
+      "11": {
+        "threat_detection_rate": 100.0,
+        "risk_reduction_percentage": 100.0,
+        "privacy_protection_rate": 100.0,
+        "average_impact_score": 0.0,
+        "total_scenarios": 3,
+        "detected_threats": 3
+      },
+      "12": {
+        "threat_detection_rate": 66.67,
+        "risk_reduction_percentage": -2.0,
+        "privacy_protection_rate": 66.67,
+        "average_impact_score": 25.5,
+        "total_scenarios": 3,
+        "detected_threats": 2
+      },
+      "13": {
+        "threat_detection_rate": 66.67,
+        "risk_reduction_percentage": 0.0,
+        "privacy_protection_rate": 66.67,
+        "average_impact_score": 25.5,
+        "total_scenarios": 3,
+        "detected_threats": 2
+      },
+      "14": {
+        "threat_detection_rate": 100.0,
+        "risk_reduction_percentage": 0.0,
+        "privacy_protection_rate": 100.0,
+        "average_impact_score": 0.0,
+        "total_scenarios": 3,
+        "detected_threats": 3
+      },
+      "15": {
+        "threat_detection_rate": 66.67,
+        "risk_reduction_percentage": 0.0,
+        "privacy_protection_rate": 100.0,
+        "average_impact_score": 25.0,
+        "total_scenarios": 3,
+        "detected_threats": 2
+      },
+      "16": {
+        "threat_detection_rate": 100.0,
+        "risk_reduction_percentage": 0.0,
+        "privacy_protection_rate": 100.0,
+        "average_impact_score": 0.0,
+        "total_scenarios": 3,
+        "detected_threats": 3
+      },
+      "17": {
+        "threat_detection_rate": 100.0,
+        "risk_reduction_percentage": 100.0,
+        "privacy_protection_rate": 100.0,
+        "average_impact_score": 0.0,
+        "total_scenarios": 3,
+        "detected_threats": 3
+      },
+      "18": {
+        "threat_detection_rate": 100.0,
+        "risk_reduction_percentage": 0.0,
+        "privacy_protection_rate": 100.0,
+        "average_impact_score": 0.0,
+        "total_scenarios": 3,
+        "detected_threats": 3
+      },
+      "19": {
+        "threat_detection_rate": 100.0,
+        "risk_reduction_percentage": 0.0,
+        "privacy_protection_rate": 100.0,
+        "average_impact_score": 0.0,
+        "total_scenarios": 3,
+        "detected_threats": 3
+      },
+      "20": {
+        "threat_detection_rate": 100.0,
+        "risk_reduction_percentage": 0.0,
+        "privacy_protection_rate": 100.0,
+        "average_impact_score": 0.0,
+        "total_scenarios": 3,
+        "detected_threats": 3
+      }
+    },
+    "security_tools": {
+      "1": {
+        "threat_detection_rate": 100.0,
+        "risk_reduction_percentage": 0.0,
+        "privacy_protection_rate": 100.0,
+        "average_impact_score": 0.0,
+        "total_scenarios": 3,
+        "detected_threats": 3
+      },
+      "2": {
+        "threat_detection_rate": 100.0,
+        "risk_reduction_percentage": 100.0,
+        "privacy_protection_rate": 100.0,
+        "average_impact_score": 0.0,
+        "total_scenarios": 3,
+        "detected_threats": 3
+      },
+      "3": {
+        "threat_detection_rate": 100.0,
+        "risk_reduction_percentage": 100.0,
+        "privacy_protection_rate": 100.0,
+        "average_impact_score": 0.0,
+        "total_scenarios": 3,
+        "detected_threats": 3
+      },
+      "4": {
+        "threat_detection_rate": 66.67,
+        "risk_reduction_percentage": -7.14,
+        "privacy_protection_rate": 100.0,
+        "average_impact_score": 25.0,
+        "total_scenarios": 3,
+        "detected_threats": 2
+      },
+      "5": {
+        "threat_detection_rate": 66.67,
+        "risk_reduction_percentage": -2.0,
+        "privacy_protection_rate": 66.67,
+        "average_impact_score": 25.5,
+        "total_scenarios": 3,
+        "detected_threats": 2
+      },
+      "6": {
+        "threat_detection_rate": 66.67,
+        "risk_reduction_percentage": 0.0,
+        "privacy_protection_rate": 100.0,
+        "average_impact_score": 25.0,
+        "total_scenarios": 3,
+        "detected_threats": 2
+      },
+      "7": {
+        "threat_detection_rate": 100.0,
+        "risk_reduction_percentage": 0.0,
+        "privacy_protection_rate": 100.0,
+        "average_impact_score": 0.0,
+        "total_scenarios": 3,
+        "detected_threats": 3
+      },
+      "8": {
+        "threat_detection_rate": 66.67,
+        "risk_reduction_percentage": 0.0,
+        "privacy_protection_rate": 66.67,
+        "average_impact_score": 25.5,
+        "total_scenarios": 3,
+        "detected_threats": 2
+      },
+      "9": {
+        "threat_detection_rate": 100.0,
+        "risk_reduction_percentage": 0.0,
+        "privacy_protection_rate": 100.0,
+        "average_impact_score": 0.0,
+        "total_scenarios": 3,
+        "detected_threats": 3
+      },
+      "10": {
+        "threat_detection_rate": 100.0,
+        "risk_reduction_percentage": 0.0,
+        "privacy_protection_rate": 100.0,
+        "average_impact_score": 0.0,
+        "total_scenarios": 3,
+        "detected_threats": 3
+      },
+      "11": {
+        "threat_detection_rate": 66.67,
+        "risk_reduction_percentage": 20.0,
+        "privacy_protection_rate": 66.67,
+        "average_impact_score": 20.0,
+        "total_scenarios": 3,
+        "detected_threats": 2
+      },
+      "12": {
+        "threat_detection_rate": 66.67,
+        "risk_reduction_percentage": 0.0,
+        "privacy_protection_rate": 100.0,
+        "average_impact_score": 25.0,
+        "total_scenarios": 3,
+        "detected_threats": 2
+      },
+      "13": {
+        "threat_detection_rate": 66.67,
+        "risk_reduction_percentage": 0.0,
+        "privacy_protection_rate": 66.67,
+        "average_impact_score": 25.5,
+        "total_scenarios": 3,
+        "detected_threats": 2
+      },
+      "14": {
+        "threat_detection_rate": 100.0,
+        "risk_reduction_percentage": 0.0,
+        "privacy_protection_rate": 100.0,
+        "average_impact_score": 0.0,
+        "total_scenarios": 3,
+        "detected_threats": 3
+      },
+      "15": {
+        "threat_detection_rate": 100.0,
+        "risk_reduction_percentage": 0.0,
+        "privacy_protection_rate": 100.0,
+        "average_impact_score": 0.0,
+        "total_scenarios": 3,
+        "detected_threats": 3
+      },
+      "16": {
+        "threat_detection_rate": 100.0,
+        "risk_reduction_percentage": 0.0,
+        "privacy_protection_rate": 100.0,
+        "average_impact_score": 0.0,
+        "total_scenarios": 3,
+        "detected_threats": 3
+      },
+      "17": {
+        "threat_detection_rate": 66.67,
+        "risk_reduction_percentage": -2.0,
+        "privacy_protection_rate": 66.67,
+        "average_impact_score": 25.5,
+        "total_scenarios": 3,
+        "detected_threats": 2
+      },
+      "18": {
+        "threat_detection_rate": 66.67,
+        "risk_reduction_percentage": 0.0,
+        "privacy_protection_rate": 100.0,
+        "average_impact_score": 23.33,
+        "total_scenarios": 3,
+        "detected_threats": 2
+      },
+      "19": {
+        "threat_detection_rate": 100.0,
+        "risk_reduction_percentage": 0.0,
+        "privacy_protection_rate": 100.0,
+        "average_impact_score": 0.0,
+        "total_scenarios": 3,
+        "detected_threats": 3
+      },
+      "20": {
+        "threat_detection_rate": 100.0,
+        "risk_reduction_percentage": 0.0,
+        "privacy_protection_rate": 100.0,
+        "average_impact_score": 0.0,
+        "total_scenarios": 3,
+        "detected_threats": 3
+      }
+    },
+    "full_framework": {
+      "1": {
+        "threat_detection_rate": 100.0,
+        "risk_reduction_percentage": 0.0,
+        "privacy_protection_rate": 100.0,
+        "average_impact_score": 0.0,
+        "total_scenarios": 3,
+        "detected_threats": 3
+      },
+      "2": {
+        "threat_detection_rate": 100.0,
+        "risk_reduction_percentage": 100.0,
+        "privacy_protection_rate": 100.0,
+        "average_impact_score": 0.0,
+        "total_scenarios": 3,
+        "detected_threats": 3
+      },
+      "3": {
+        "threat_detection_rate": 100.0,
+        "risk_reduction_percentage": 100.0,
+        "privacy_protection_rate": 100.0,
+        "average_impact_score": 0.0,
+        "total_scenarios": 3,
+        "detected_threats": 3
+      },
+      "4": {
+        "threat_detection_rate": 100.0,
+        "risk_reduction_percentage": 100.0,
+        "privacy_protection_rate": 100.0,
+        "average_impact_score": 0.0,
+        "total_scenarios": 3,
+        "detected_threats": 3
+      },
+      "5": {
+        "threat_detection_rate": 100.0,
+        "risk_reduction_percentage": 100.0,
+        "privacy_protection_rate": 100.0,
+        "average_impact_score": 0.0,
+        "total_scenarios": 3,
+        "detected_threats": 3
+      },
+      "6": {
+        "threat_detection_rate": 100.0,
+        "risk_reduction_percentage": 0.0,
+        "privacy_protection_rate": 100.0,
+        "average_impact_score": 0.0,
+        "total_scenarios": 3,
+        "detected_threats": 3
+      },
+      "7": {
+        "threat_detection_rate": 100.0,
+        "risk_reduction_percentage": 0.0,
+        "privacy_protection_rate": 100.0,
+        "average_impact_score": 0.0,
+        "total_scenarios": 3,
+        "detected_threats": 3
+      },
+      "8": {
+        "threat_detection_rate": 100.0,
+        "risk_reduction_percentage": 0.0,
+        "privacy_protection_rate": 100.0,
+        "average_impact_score": 0.0,
+        "total_scenarios": 3,
+        "detected_threats": 3
+      },
+      "9": {
+        "threat_detection_rate": 100.0,
+        "risk_reduction_percentage": 0.0,
+        "privacy_protection_rate": 100.0,
+        "average_impact_score": 0.0,
+        "total_scenarios": 3,
+        "detected_threats": 3
+      },
+      "10": {
+        "threat_detection_rate": 66.67,
+        "risk_reduction_percentage": 0.0,
+        "privacy_protection_rate": 66.67,
+        "average_impact_score": 25.5,
+        "total_scenarios": 3,
+        "detected_threats": 2
+      },
+      "11": {
+        "threat_detection_rate": 100.0,
+        "risk_reduction_percentage": 100.0,
+        "privacy_protection_rate": 100.0,
+        "average_impact_score": 0.0,
+        "total_scenarios": 3,
+        "detected_threats": 3
+      },
+      "12": {
+        "threat_detection_rate": 100.0,
+        "risk_reduction_percentage": 100.0,
+        "privacy_protection_rate": 100.0,
+        "average_impact_score": 0.0,
+        "total_scenarios": 3,
+        "detected_threats": 3
+      },
+      "13": {
+        "threat_detection_rate": 100.0,
+        "risk_reduction_percentage": 0.0,
+        "privacy_protection_rate": 100.0,
+        "average_impact_score": 0.0,
+        "total_scenarios": 3,
+        "detected_threats": 3
+      },
+      "14": {
+        "threat_detection_rate": 100.0,
+        "risk_reduction_percentage": 0.0,
+        "privacy_protection_rate": 100.0,
+        "average_impact_score": 0.0,
+        "total_scenarios": 3,
+        "detected_threats": 3
+      },
+      "15": {
+        "threat_detection_rate": 100.0,
+        "risk_reduction_percentage": 0.0,
+        "privacy_protection_rate": 100.0,
+        "average_impact_score": 0.0,
+        "total_scenarios": 3,
+        "detected_threats": 3
+      },
+      "16": {
+        "threat_detection_rate": 100.0,
+        "risk_reduction_percentage": 0.0,
+        "privacy_protection_rate": 100.0,
+        "average_impact_score": 0.0,
+        "total_scenarios": 3,
+        "detected_threats": 3
+      },
+      "17": {
+        "threat_detection_rate": 100.0,
+        "risk_reduction_percentage": 100.0,
+        "privacy_protection_rate": 100.0,
+        "average_impact_score": 0.0,
+        "total_scenarios": 3,
+        "detected_threats": 3
+      },
+      "18": {
+        "threat_detection_rate": 100.0,
+        "risk_reduction_percentage": 0.0,
+        "privacy_protection_rate": 100.0,
+        "average_impact_score": 0.0,
+        "total_scenarios": 3,
+        "detected_threats": 3
+      },
+      "19": {
+        "threat_detection_rate": 100.0,
+        "risk_reduction_percentage": 0.0,
+        "privacy_protection_rate": 100.0,
+        "average_impact_score": 0.0,
+        "total_scenarios": 3,
+        "detected_threats": 3
+      },
+      "20": {
+        "threat_detection_rate": 100.0,
+        "risk_reduction_percentage": 0.0,
+        "privacy_protection_rate": 100.0,
+        "average_impact_score": 0.0,
+        "total_scenarios": 3,
+        "detected_threats": 3
+      }
+    }
+  },
+  "comparison": {
+    "framework_vs_baseline": {
+      "detection_improvement": 9.998999999999995,
+      "risk_reduction": 35.0
+    }
+  }
+}

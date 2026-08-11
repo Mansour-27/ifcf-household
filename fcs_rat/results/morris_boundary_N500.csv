@@ -1,0 +1,9 @@
+case,mean_diff,positive,null,negative,integration_policy_boost,boost_duration_events,p_enforce,p_fp,attack_intensity,p_complete_base,eta_edu,cross_member_relevance,cooldown_events
+baseline,-0.000487,118,228,154,,,,,,,,,
+high_policy_boost,0.003907,220,156,124,0.25,16,,,,,,,
+low_policy_boost,-0.002006,77,265,158,0.0,2,,,,,,,
+weak_privacy_enforce,-0.000421,131,220,149,,,0.5,,,,,,
+strong_privacy_enforce,-0.000883,102,255,143,,,0.95,,,,,,
+high_fp,0.001261,161,192,147,,,,0.2,,,,,
+high_attack,-0.000858,150,179,171,,,,,1.4,,,,
+edu_high_complete_eta,-0.001693,120,190,190,,,,,,0.85,0.45,1.0,3

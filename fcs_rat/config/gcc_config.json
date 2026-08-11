@@ -1,0 +1,45 @@
+{
+  "gcc_adaptation": {
+    "region": "GCC",
+    "language": "Arabic",
+    "cultural_factors": {
+      "family_structure": {
+        "type": "extended",
+        "influence": "high",
+        "impact_on_privacy": "increased"
+      },
+      "privacy_norms": {
+        "level": "high",
+        "cultural_sensitivity": "very_high",
+        "impact_on_risk": "increased"
+      },
+      "digital_adoption": {
+        "level": "moderate",
+        "trend": "increasing",
+        "impact_on_threats": "moderate"
+      }
+    },
+    "regional_threats": {
+      "common_threats": [
+        "phishing_arabic",
+        "social_engineering_cultural",
+        "privacy_violation_cultural"
+      ],
+      "threat_adjustments": {
+        "phishing": {
+          "sophistication_multiplier": 1.1,
+          "success_probability_multiplier": 1.05
+        },
+        "privacy": {
+          "sensitivity_multiplier": 1.15,
+          "impact_multiplier": 1.1
+        }
+      }
+    },
+    "adaptation_rules": {
+      "privacy_risk_adjustment": 1.15,
+      "cultural_threat_weight": 0.3,
+      "family_structure_weight": 0.2
+    }
+  }
+}

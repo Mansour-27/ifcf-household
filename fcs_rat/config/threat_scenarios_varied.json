@@ -1,0 +1,150 @@
+{
+  "scenarios": [
+    {
+      "scenario_id": "phishing_001",
+      "name": "Phishing Attack - Multiple Variations",
+      "type": "phishing",
+      "description": "Simulate phishing attacks with varying sophistication levels",
+      "threats": [
+        {
+          "threat_id": "phishing_basic_child",
+          "target": "child",
+          "sophistication_level": 5,
+          "success_probability": 0.55,
+          "severity": 65,
+          "data_exposed": ["email", "password"]
+        },
+        {
+          "threat_id": "phishing_moderate_child",
+          "target": "child",
+          "sophistication_level": 7,
+          "success_probability": 0.45,
+          "severity": 75,
+          "data_exposed": ["email", "password", "social_media"]
+        },
+        {
+          "threat_id": "phishing_advanced_parent",
+          "target": "parent",
+          "sophistication_level": 8,
+          "success_probability": 0.35,
+          "severity": 85,
+          "data_exposed": ["email", "password", "financial_info", "bank_accounts"]
+        },
+        {
+          "threat_id": "phishing_spear_parent",
+          "target": "parent",
+          "sophistication_level": 9,
+          "success_probability": 0.25,
+          "severity": 90,
+          "data_exposed": ["email", "password", "financial_info", "personal_data"]
+        }
+      ],
+      "parameters": {
+        "email_sophistication": [5, 6, 7, 8, 9],
+        "target_selection": "varied",
+        "attack_duration": 48,
+        "variations_per_scenario": 4
+      }
+    },
+    {
+      "scenario_id": "malware_001",
+      "name": "Malware Infection - Multiple Types",
+      "type": "malware",
+      "description": "Simulate various malware types and infection vectors",
+      "threats": [
+        {
+          "threat_id": "malware_trojan_download",
+          "target": "child",
+          "infection_vector": "download",
+          "malware_type": "trojan",
+          "success_probability": 0.55,
+          "severity": 70,
+          "spread_probability": 0.25,
+          "data_compromised": ["personal_files", "credentials"]
+        },
+        {
+          "threat_id": "malware_worm_email",
+          "target": "family",
+          "infection_vector": "email",
+          "malware_type": "worm",
+          "success_probability": 0.40,
+          "severity": 80,
+          "spread_probability": 0.45,
+          "data_compromised": ["network_files", "shared_data"]
+        },
+        {
+          "threat_id": "malware_ransomware",
+          "target": "family",
+          "infection_vector": "email",
+          "malware_type": "ransomware",
+          "success_probability": 0.30,
+          "severity": 95,
+          "spread_probability": 0.50,
+          "data_compromised": ["all_files", "encrypted"]
+        },
+        {
+          "threat_id": "malware_spyware_usb",
+          "target": "child",
+          "infection_vector": "usb",
+          "malware_type": "spyware",
+          "success_probability": 0.45,
+          "severity": 75,
+          "spread_probability": 0.20,
+          "data_compromised": ["keystrokes", "screenshots", "credentials"]
+        }
+      ],
+      "parameters": {
+        "malware_types": ["trojan", "worm", "ransomware", "spyware"],
+        "infection_vectors": ["download", "email", "usb", "network"],
+        "spread_rate": 0.35,
+        "variations_per_scenario": 4
+      }
+    },
+    {
+      "scenario_id": "privacy_breach_001",
+      "name": "Privacy Data Breach - Multiple Types",
+      "type": "privacy",
+      "description": "Simulate various privacy breach scenarios",
+      "threats": [
+        {
+          "threat_id": "privacy_unauthorized_access",
+          "target": "family_data",
+          "data_sensitivity": 75,
+          "exposure_probability": 0.45,
+          "impact_severity": 70,
+          "data_exposed": ["personal_info", "contacts"]
+        },
+        {
+          "threat_id": "privacy_data_sharing_violation",
+          "target": "child_data",
+          "data_sensitivity": 90,
+          "exposure_probability": 0.35,
+          "impact_severity": 85,
+          "data_exposed": ["child_location", "school_info", "photos"]
+        },
+        {
+          "threat_id": "privacy_location_tracking",
+          "target": "child",
+          "data_sensitivity": 95,
+          "exposure_probability": 0.50,
+          "impact_severity": 90,
+          "data_exposed": ["real_time_location", "movement_patterns"]
+        },
+        {
+          "threat_id": "privacy_app_data_collection",
+          "target": "family",
+          "data_sensitivity": 80,
+          "exposure_probability": 0.40,
+          "impact_severity": 75,
+          "data_exposed": ["app_usage", "device_info", "behavioral_data"]
+        }
+      ],
+      "parameters": {
+        "data_types": ["personal_info", "location", "contacts", "photos", "behavioral"],
+        "breach_sources": ["app", "website", "service", "device", "third_party"],
+        "violation_types": ["unauthorized_access", "data_sharing", "location_tracking", "excessive_collection"],
+        "variations_per_scenario": 4
+      }
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+configuration,N,mean_nrl,mean_security_nrl,mean_privacy_nrl,mean_compromises,mean_privacy_exposures,mean_alerts,mean_edu,mean_policy,mean_unnecessary_policy,mechanism
+I0,200,0.132857,0.11882,0.164142,7.66,5.105,59.895,18.85,0.0,0.0,none(=M7)
+I1,200,0.132857,0.11882,0.164142,7.66,5.105,59.895,18.85,0.0,0.0,"broadcast=True,policy=False,edu_cross=False"
+I2,200,0.130948,0.118749,0.158118,7.655,4.92,59.71,18.8,2.255,1.96,"broadcast=False,policy=True,edu_cross=False"
+I3,200,0.134141,0.120713,0.164142,7.78,5.105,59.895,20.255,0.0,0.0,"broadcast=False,policy=False,edu_cross=True"
+I4,200,0.130948,0.118749,0.158118,7.655,4.92,59.71,18.8,2.255,1.96,"broadcast=True,policy=True,edu_cross=False"
+I5,200,0.134141,0.120713,0.164142,7.78,5.105,59.895,20.255,0.0,0.0,"broadcast=True,policy=False,edu_cross=True"
+I6,200,0.132232,0.120642,0.158118,7.775,4.92,59.71,20.265,2.255,1.96,"broadcast=False,policy=True,edu_cross=True"
+I7,200,0.132232,0.120642,0.158118,7.775,4.92,59.71,20.265,2.255,1.96,"broadcast=True,policy=True,edu_cross=True"

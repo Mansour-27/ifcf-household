@@ -1,0 +1,5 @@
+# Python dependencies for FCS-RAT reproduction (pinned for v1.1 pre-submission)
+# OS note: developed/tested on Ubuntu (WSL) with Python 3.10+.
+matplotlib==3.8.4
+numpy==1.26.4
+# Remaining analysis uses Python standard library only.

@@ -1,0 +1,12 @@
+condition,M7_sec_nrl,M8_sec_nrl,M7_priv_nrl,M8_priv_nrl,M7_combined,M8_combined,M7_compromises,M8_compromises,M7_exposures,M8_exposures,delta_combined,expected
+baseline,0.124972,0.095311,0.090667,0.090667,0.116283,0.094135,8,6,2,2,0.022148,reference behaviour
+p_det=0,0.423357,0.419153,0.090667,0.090667,0.339092,0.335952,27,27,2,2,0.0031400000000000317,security detection off ⇒ more compromises
+p_det=1,0.053508,0.053508,0.090667,0.090667,0.06292,0.06292,3,3,2,2,0.0,perfect detection ⇒ fewer compromises
+p_enforce=0,0.124972,0.108294,0.443576,0.443576,0.20567,0.193216,8,7,10,10,0.012453999999999993,no privacy enforcement ⇒ more exposures
+p_enforce=1,0.124972,0.095311,0.049054,0.049054,0.105743,0.083595,8,6,1,1,0.022148,max enforcement ⇒ fewer exposures
+no_education_completion,0.124972,0.124972,0.090667,0.090667,0.116283,0.116283,8,8,2,2,0.0,L stays near 0
+p_fp=0,0.124972,0.095311,0.090667,0.090667,0.116283,0.094135,8,6,2,2,0.022148,no false-positive alerts
+cooldown=1,0.124972,0.108294,0.090667,0.090667,0.116283,0.103829,8,7,2,2,0.012453999999999993,dense education offers
+cooldown=100,0.124972,0.108294,0.090667,0.090667,0.116283,0.103829,8,7,2,2,0.012453999999999993,rare education offers
+no_threats,0.0,0.0,0.0,0.0,0.0,0.0,0,0,0,0,0.0,near-zero potential/realized
+max_attack_intensity,0.125844,0.142375,0.172353,0.172353,0.138229,0.150357,8,9,4,4,-0.012128,higher severity/q
