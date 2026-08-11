@@ -12,7 +12,7 @@ pip install -r requirements.txt
 Python 3.10+ recommended.
 
 ## Reproduce
-See `fcs_rat/REPRODUCE.md` for verification, analyses, and checksums.  
+See `fcs_rat/REPRODUCE.md` for audits, analyses, and checksums.  
 SHA-256 checksums: `SHA256SUMS` and `fcs_rat/results/SHA256SUMS`.
 
 ## Contents
